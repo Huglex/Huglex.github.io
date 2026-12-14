@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Karl Lexvold | Sound Design</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#e9eef0;--ink:#132a33;--soft:#4a626b;--panel:#fff;--cue:#b4236a;color-scheme:light}
-@media(prefers-color-scheme:dark){:root{--bg:#10242c;--ink:#e6f0f2;--soft:#9db6be;--panel:#17323c;--cue:#ff79b4;color-scheme:dark}}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+:root{--bg:#e8eefc;--ink:#14213d;--soft:#465579;--panel:#d3e0fa;--cue:#b4236a;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1836;--ink:#e6ecfa;--soft:#a6b4d8;--panel:#1b2b5c;--cue:#ff79b4;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "Times New Roman",Times,serif}
 main{max-width:46rem;margin:auto;padding:1.5rem}
 h1{font-size:clamp(2.8rem,11vw,5.5rem);line-height:.95;margin:3rem 0 1rem}
 h2{margin:3.5rem 0 1rem;border-bottom:3px solid var(--cue);padding-bottom:.3rem}
@@ -18,11 +17,16 @@ h3{margin:0}
 article{background:var(--panel);padding:1.2rem;margin-bottom:.8rem;border-left:6px solid var(--cue)}
 audio,iframe{width:100%}
 iframe{aspect-ratio:16/9;border:0}
+.headshot{display:block;width:11rem;height:11rem;border-radius:50%;object-fit:cover;background:var(--panel);margin-top:2rem}
+h1{margin-top:1rem}
+header{text-align:center}
+.headshot{margin-left:auto;margin-right:auto}
 </style>
 </head>
 <body>
 <main>
 <header>
+  <img class="headshot" src="headshot.jpg" alt="">
   <h1>Karl Lexvold</h1>
   <p>Sound designer. BS in Digital Sound Design, Dakota State University.</p>
   <p><a href="#work">Hear my work</a> or <a href="#contact">get in touch</a></p>
@@ -34,7 +38,7 @@ iframe{aspect-ratio:16/9;border:0}
 <h2 id="work">Work</h2>
 <article>
   <h3>Bardella and the Curse of Silence</h3>
-  <p>I am a solo developer working on this game, which has a <a href="https://store.steampowered.com/app/4551660/Bardella_and_the_Curse_of_Silence/">Demo currently out on steam.</a> I Created every sound effect, composed and recorded all music, and implemented everything utilizing Wwise. Below is some islolated clips of some of my favorite pieces of audio, which come from the damage and death sound effects of the player character. I also did all of the programming and almost all the art, but that is much less relevant.</p>
+  <p>I am a solo developer working on this game, which has a <a href="https://store.steampowered.com/app/4551660/Bardella_and_the_Curse_of_Silence/">Demo currently out on Steam.</a> I created every sound effect, composed and recorded all music, and implemented everything utilizing Wwise. Below are some isolated clips of some of my favorite pieces of audio, which come from the damage and death sound effects of the player character. I also did all of the programming and almost all the art, but that is much less relevant.</p>
   <h5>Player Damage Variation 1</h5>
   <audio controls preload="none" src="audio/Damage_var1.wav"></audio>
   <h5>Player Damage Variation 2</h5>
@@ -56,7 +60,7 @@ iframe{aspect-ratio:16/9;border:0}
 <h2>Audio programming</h2>
 <article>
   <h3>Deer Hunter</h3>
-  <p>Implemented FMOD into GoDot deer hunting game, including triggering sound effects in several scripts and utilizing GdExtension for implementation. <a href="https://github.com/Huglex/deer-hunter/tree/FMOD-Work">Here is the GitHub project,</a> most work is in the Scripts folder.</p>
+  <p>Implemented FMOD into Godot deer hunting game, including triggering sound effects in several scripts and utilizing GDExtension for implementation. <a href="https://github.com/Huglex/deer-hunter/tree/FMOD-Work">Here is the GitHub project,</a> most work is in the Scripts folder.</p>
 </article>
 
 <article>
@@ -65,14 +69,13 @@ iframe{aspect-ratio:16/9;border:0}
 </article>
 
 <h2>About</h2>
-<p>I recently Graduated Summa Cum Laude from Dakota State University with a BS in Digital Arts and Design: Digital Sound Design. During my classwork, I also took so many game design classes I likely could have had a minor if DSU offered it, and I took any opportunity to participate in the exciting process of game development, including attending several years of the Global Game Jam event hosted by the school.
+<p>I recently graduated Summa Cum Laude from Dakota State University with a BS in Digital Arts and Design: Digital Sound Design. During my classwork, I also took so many game design classes I likely could have had a minor if DSU offered it, and I took any opportunity to participate in the exciting process of game development, including attending several years of the Global Game Jam event hosted by the school.
 <br>Aside from game development and sound design, I have a passion for helping people, and strong time management and leadership skills.
 <br>To summarize, I am a sound designer, audio implementer, composer, game designer, and leader.</p>
 
 <h2 id="contact">Contact and Other Links</h2>
 <p>
 <a href="mailto:khlexvold@gmail.com">Email</a>
-<br>Phone Number: (320) 241-5363
 <br><a href="https://www.linkedin.com/in/karl-lexvold">LinkedIn</a>
 <br><a href="https://github.com/Huglex">GitHub</a>
 </p>
